@@ -84,7 +84,7 @@ def test_buy_and_hold_metrics():
 
 def test_binance_files_mix_headers_and_time_units(tmp_path):
     def rows(start, unit):
-        times = pd.date_range(start, periods=6, freq="4h").astype("int64") // unit
+        times = pd.date_range(start, periods=6, freq="4h").as_unit("ns").astype("int64") // unit
         return "\n".join(f"{t},1,3,0.5,2,10,0,0,0,0,0,0" for t in times)
 
     (tmp_path / "a.csv").write_text(rows("2024-01-01", 10**6))
