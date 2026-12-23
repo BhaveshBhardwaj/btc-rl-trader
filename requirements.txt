@@ -1,26 +1,7 @@
-# Core Dependencies
-numpy>=1.21.0
-pandas>=1.3.0
-pandas-ta>=0.3.14b0
-
-# RL Framework
-gymnasium>=0.27.0
-stable-baselines3>=2.0.0
-sb3-contrib>=2.0.0
-torch>=2.0.0  # PyTorch backend for SB3
-
-# Data Fetching
-yfinance>=0.2.0
-
-# Data Download (Binance Historical)
-binance-historical-data>=1.1.0
-
-# Visualization
-matplotlib>=3.5.0
-
-# Utilities
-python-dotenv>=0.20.0
-
-# Optional: For production deployment
-# aiohttp>=3.8.0
-# ccxt>=2.0.0  # For live trading APIs
+gymnasium>=0.29
+numpy>=1.26
+pandas>=2.0
+sb3-contrib>=2.2
+stable-baselines3>=2.2
+torch>=2.2
+yfinance>=0.2.40
